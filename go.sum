@@ -18,6 +18,8 @@ github.com/buildkite/agent/v4 v4.12.0 h1:buIk60hbNRBUECNuH4k4Bab/OKPngQBi9K8qJec
 github.com/buildkite/agent/v4 v4.12.0/go.mod h1:367199k27koh8w69+6LSqP1AUWAyYHTd//Szb9X7xLw=
 github.com/buildkite/agent/v4 v4.14.0 h1:9VLHprm2rqwBAPZ2vmg7vtbY+rPMpxVbNhXoE82OldM=
 github.com/buildkite/agent/v4 v4.14.0/go.mod h1:gETZQOOxEUZbmLI2sVx8oJaL/TvAbeSQT0G00f+m1B4=
+github.com/buildkite/agent/v4 v4.17.0 h1:Lb7sI7O/ad/sW09ZnhZx4B9m3OxKmZdUHtVmxF6awOM=
+github.com/buildkite/agent/v4 v4.17.0/go.mod h1:44WNbDFfB2fIQ8fPnok2hLmdv8JScwYovm33/NCFzME=
 github.com/buildkite/bintest/v3 v3.3.0 h1:RTWcSaJRlOT6t/K311ejPf+0J3LE/QEODzVG3vlLnWo=
 github.com/buildkite/bintest/v3 v3.3.0/go.mod h1:btqpTsVODiJcb0NMdkkmtMQ6xoFc2W/nY5yy+3I0zcs=
 github.com/buildkite/osc7501 v0.3.1 h1:T+uuSCkiQgH39D+d0uL7k305jYkO7/iW8Iph83s2QB4=
